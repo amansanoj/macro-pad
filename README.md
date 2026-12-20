@@ -1,4 +1,4 @@
-# macro-pad
+# ![macro-pad](https://studio.amansanoj.com/amansanoj/macro-pad?format=banner)
 
 macro-pad turns four mechanical switches connected to an ESP32-WROOM-32 into a configurable Bluetooth macro controller for macOS. The ESP32 sends debounced key transitions over a small custom BLE protocol; the native companion app owns assignments, permissions, persistence, and action execution.
 
